@@ -28,7 +28,7 @@ pipeline {
         stage('SonarQube Analysis') {
             steps {
                 withSonarQubeEnv('SonarQube-Local') {
-                    sh 'mvn sonar:sonar -Dsonar.projectKey=QuickCalc'
+                    sh 'mvn sonar:sonar -Dsonar.projectKey=secondassessment'
                 }
             }
         }
